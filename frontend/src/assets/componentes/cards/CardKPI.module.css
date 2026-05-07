@@ -1,0 +1,109 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid;
+  transition: all 0.3s ease;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.principal {
+  border-left-color: #A5576C;
+}
+
+.sucesso {
+  border-left-color: #10b981;
+}
+
+.aviso {
+  border-left-color: #f59e0b;
+}
+
+.erro {
+  border-left-color: #ef4444;
+}
+
+.info {
+  border-left-color: #3b82f6;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.icone {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.conteudo {
+  flex: 1;
+}
+
+.valor {
+  margin: 8px 0 4px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.subtitulo {
+  margin: 0;
+  font-size: 12px;
+  color: #999;
+}
+
+.variacao {
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  width: fit-content;
+}
+
+.positivo {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.negativo {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+@media (max-width: 768px) {
+  .card {
+    min-height: 120px;
+    padding: 16px;
+  }
+
+  .valor {
+    font-size: 24px;
+  }
+
+  .icone {
+    font-size: 20px;
+  }
+}
